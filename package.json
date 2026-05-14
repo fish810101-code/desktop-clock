@@ -1,0 +1,14 @@
+{
+  "name": "desktop-clock",
+  "version": "1.0.0",
+  "description": "A classic analog desktop clock widget",
+  "main": "main.js",
+  "scripts": {
+    "start": "LIBVA_DRIVER_NAME=i965 electron . --no-sandbox"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
